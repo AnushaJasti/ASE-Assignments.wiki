@@ -46,7 +46,7 @@ Batch Number : 13
 
 2. You will see an option as "Add extension to Chrome or Firefox". Click on it.
 
-https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Screenshot%20(27).png?raw=true
+![](https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Screenshot%20(27).png?raw=true)
 
 3. The extension of ZenHub has been added to your Chrome now. You can see that in the top right corner of your Chrome tab.
 
