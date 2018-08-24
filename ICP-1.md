@@ -108,6 +108,9 @@ https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Scree
 
 # Ionic Installation : 
 
+1. Open Command Prompt and type in the following command to install ionic
+>npm install -g cordova ionic
+
 ![](https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Screenshot%20(42).png?raw=true)
 
 
