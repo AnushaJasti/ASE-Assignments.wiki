@@ -1,3 +1,9 @@
+Name : Anusha Jasti
+Class ID : 18
+UMKC Email id : ajfmc@mail.umkc.edu
+Batch Number : 13
+***
+
 # Steps to install and use GitHub : 
 
 1. Go to the website www.github.com and sign up for an account.
@@ -28,6 +34,8 @@
 
 7. Our Repository is now cloned into our desktop. You can access it from anywhere now.
 
+***
+
 # How to add ZenHub as a Chrome Extension : 
 1. Open the website www.zenhub.io/ and enter your mail id.
 
@@ -41,6 +49,8 @@ https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Scree
 
 ![](https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Screenshot%20(29).png?raw=true)
 
+***
+
 # Installation of WebStorm : 
 1. Download the application from website www.jetbrains.com/webstorm/
 
@@ -51,6 +61,8 @@ https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Scree
 ![](https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Screenshot%20(31).png?raw=true)
 
 ![](https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Screenshot%20(32).png?raw=true)
+
+***
 
 # Installation of Brackets : 
 1. Go to the website www.brackets.io/ and download the application and run it.
@@ -65,6 +77,8 @@ https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Scree
 
 ![](https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Screenshot%20(36).png?raw=true)
 
+***
+
 # Installation of IDE's Android Studio : 
 
 *  Install the application from the website www.developer.android.com/studio/ and set it up and download all the components.
@@ -76,6 +90,8 @@ https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Scree
 ![](https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Screenshot%20(44).png?raw=true)
 
 
+***
+
 # Node Installation : 
 
 1. Open the website www.nodejs.org/en/ and install the software and set it up.
@@ -84,9 +100,15 @@ https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Scree
 
 ![](https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Screenshot%20(41).png?raw=true)
 
+
+***
+
 # Ionic Installation : 
 
 ![](https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Screenshot%20(42).png?raw=true)
+
+
+***
 
 # Creately SignUp : 
 
@@ -95,3 +117,4 @@ https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Scree
 ![](https://github.com/AnushaJasti/CS5551_team13-1_ICP/blob/master/destination/Screenshot%20(43).png?raw=true)
 
 
+***
