@@ -38,15 +38,15 @@ Our results include the calorie count in grams and the total weight of the item 
 * Our Input should have only one text field where we have to enter the name of the item we want to retreive the details of.
 ![](https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%203/Documentation/2.PNG?raw=true)
 
-![](https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%203/Documentation/Screenshot%20(83).png?raw=true)
+![](https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%203/Documentation/Screenshot%20(88).png?raw=true)
 
 ***
 # Output : 
 * In order to get the output we should first enter the item name in the text field.
-![](https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%203/Documentation/Screenshot%20(84).png?raw=true)
+![](https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%203/Documentation/Screenshot%20(90).png?raw=true)
 
 * Then upon clicking the Get Details button we will the desired output.
-![](https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%203/Documentation/Screenshot%20(86).png?raw=true)
+![](https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%203/Documentation/Screenshot%20(89).png?raw=true)
 
 * One is the calorie count and the total weight of the item using the Nutririonix API.
 
