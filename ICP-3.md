@@ -36,7 +36,7 @@ Our results include the calorie count in grams and the total weight of the item 
 ***
 # Input : 
 * Our Input should have only one text field where we have to enter the name of the item we want to retreive the details of.
-![](https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%203/Documentation/2.PNG?raw=true)
+![](https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%203/Documentation/5.PNG?raw=true)
 
 ![](https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%203/Documentation/Screenshot%20(88).png?raw=true)
 
