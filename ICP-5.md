@@ -50,13 +50,15 @@ One for the Camera Option and other for the Current Location Option.
 
 ## Output : 
 
-![](https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%205/Documentation/Output%201.jpg?raw=true)
+<img src="https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%205/Documentation/Output%201.jpg?raw=true"  height="500" width="300">
 
 
 * Upon Clicking the "Take Photo" option we can click a photo of our surroundings or ourself using the camera app in the Phone.
 
-![](https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%205/Documentation/Output%202.jpg?raw=true)
+<img src="https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%205/Documentation/Output%202.jpg?raw=true"  height="500" width="300">
 
 
 * Upon clicking the "Get Current Location" button, it redirects to google maps where the user's current location is being displayed along with the Latitude and Longitude.
+
+<img src="https://github.com/AnushaJasti/ASE-Assignments/blob/master/ICP%205/Documentation/Output3.jpg?raw=true"  height="500" width="300">
 
